@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changana-ai"
+version = "0.1.0"
+description = "Open speech tools (ASR and TTS) and a learning manual for Changana (Xichangana), a Mozambican language."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+dependencies = []
+
+[project.optional-dependencies]
+asr = ["torch", "transformers>=4.40", "datasets", "soundfile", "librosa", "accelerate"]
+tts = ["torch", "transformers>=4.40", "soundfile", "scipy"]
+dev = ["pytest"]
+
+[project.scripts]
+changana-data = "changana.data.prepare:main"
+changana-eval = "changana.asr.evaluate:main"
+changana-manual = "changana.manual.build:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

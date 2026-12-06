@@ -1,0 +1,10 @@
+{
+  "id": "01",
+  "title": "Lição 1: Saudações",
+  "reviewed": false,
+  "note": "Exemplos iniciais. TODOS os textos devem ser revistos por falantes nativos antes de publicar.",
+  "phrases": [
+    { "id": "a", "changana": "Avuxeni", "portuguese": "Bom dia" },
+    { "id": "b", "changana": "Khanimambo", "portuguese": "Obrigado/a" }
+  ]
+}
